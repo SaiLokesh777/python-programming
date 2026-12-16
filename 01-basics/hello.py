@@ -96,12 +96,12 @@
 # for x in range(4):
 #     print(n[x])
 
-# """break ,continue"""
+"""break ,continue"""
 
-# for i in range(1,20):
-#     if i==7:
-#         continue
-# print(i)
+for i in range(1,20):
+    if i==7:
+        break
+    print(i)
 
 """break ,continue"""
 
